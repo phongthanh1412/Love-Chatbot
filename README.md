@@ -49,10 +49,10 @@ docker run --rm -e API_KEY=your_gemini_api_key_here kb-sync main.py
 
 Scheduled daily at `02:00 UTC` via [daily_sync.yml](.github/workflows/daily_sync.yml) (using `GEMINI_API_KEY` repository secret and `actions/cache` for `data/sync_state.json`).
 
-- **Daily Job Logs / Artifacts**: `<ADD_YOUR_GITHUB_ACTIONS_RUN_URL_HERE>`
+- **Daily Job Logs / Artifacts**: [`Run 50252925833 - Daily sync`](https://github.com/phongthanh1412/Love-Chatbot/actions/runs/49764214703)
 
 ## Assistant Sanity Check Screenshot
 
 > Ask: *"How do I add a YouTube video?"*
 
-![Assistant Screenshot](docs/assistant-screenshot.png)
+![Assistant Screenshot](docs\qa01.png)
