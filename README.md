@@ -55,4 +55,4 @@ Scheduled daily at `02:00 UTC` via [daily_sync.yml](.github/workflows/daily_sync
 
 > Ask: *"How do I add a YouTube video?"*
 
-![Assistant Screenshot](docs\qa01.png)
+![Assistant Screenshot](./docs/qa01.png)
